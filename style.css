@@ -90,3 +90,15 @@ footer{
     }
 
 }
+.numbers-container {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+}
+
+.numbers-container img {
+    width: 100%;
+    height: auto;
+}
