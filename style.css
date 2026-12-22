@@ -1,0 +1,74 @@
+body{
+    background: rgb(0, 87, 217);
+    margin: 0;
+    min-height: 100vh;
+    padding-bottom: 100ox;
+}
+
+
+header{
+    background : rgb(0, 87, 217);
+    color: rgb(212,175,55);
+    text-align: center;
+    text-shadow: 3px 3px 6px black;
+    font-size: 60px;
+}
+
+.game{
+    margin: 0 auto;
+    width: 612px;
+    text-align: center;
+    font-family: system-ui;
+    color : rgb(212, 175, 55);
+    box-shadow: 3px 4px 10px 2px black;
+}
+.title{
+    background: rgb(212, 175, 55);
+    color: rgb(0, 87, 217);
+    padding: 50px 100px;
+    margin: 5px 0;
+    font-size: 50px;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+.Numero{
+    width: 200px;
+    height: 200px;
+    background: rgb(212, 175, 55);
+    float: left;
+    margin: 2px;
+}
+.Numero img{
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgb(212, 175, 55);
+    transition: 0.3s;
+}
+.Numero img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 20px gold;
+}
+.Numero img:active{
+    transform: scale(0.95);
+}
+.Numero:hover{
+    cursor: pointer;
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+
+
+    background: #001044;
+    font-size: 30px;
+    text-align: center;
+    padding: 10px;
+    color: gold;
+
+    border-top: 3px solid gold;
+    z-index: 1000;
+}
