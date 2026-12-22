@@ -119,3 +119,29 @@ footer{
     width: 100%;
     height: auto;
 }
+@media screen and (max-width: 768px) {
+
+    footer {
+        width: 100%;
+        padding: 25px 10px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    footer p {
+        font-size: 20px;
+        line-height: 1.8;
+        margin: 15px 0;
+    }
+
+    main {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
