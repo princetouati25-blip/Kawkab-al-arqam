@@ -1,44 +1,113 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>كوكب الأرقــــــــــــــــــــــــــــــام</title>
+
+    <title>كوكب الأرقام</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
-        <h1>كوكب الأرقــــــــــــــــــــــــــــــام</h1>
-        <p>مع رائد الأرقام و مساعد رائد الأرقام </p>
+        <h1>كوكب الأرقام</h1>
+        <p>مع رائد الأرقام ومساعد رائد الأرقام</p>
     </header>
 
     <main class="game" id="affich">
 
-        <div class="title" id="title"></div>
-        <div class="Numero" id="ra2ed" onclick="numero('أنا رائد الأرقام')"><img src="image/رائد الأرقام.jfif"></div> 
-        <div class="Numero" id="robo" onclick="numero('أنا مساعد الأرقام')"><img src="image/روبو.jfif"></div>
-        <div class="Numero" id="num0" onclick="numero('أنا الرقم صفر')"><img src="image/الرقم صفر.jfif"  alt="الرقم صفر"></div>
+        <section class="welcome">
+            <h2>مرحباً بك في كوكب الأرقام!</h2>
+            <p>اضغط على الشخصية أو الرقم للتعرف عليه والاستماع إليه.</p>
+        </section>
 
-        <div class="Numero" id="num1" onclick="numero('أنا الرقم واحد')"><img src="image/الرقم واحد.jfif"></div> 
-        <div class="Numero" id="num2" onclick="numero('أنا الرقم اثنان')"><img src="image/الرقم اثنان.jfif"></div>
-        <div class="Numero" id="num3" onclick="numero('أنا الرقم ثلاثة')"><img src="image/الرقم ثلاثة.jfif"></div>
+        <div class="title" id="title"
+             role="status" aria-live="polite">
+        </div>
 
-        <div class="Numero" id="num4" onclick="numero('أنا الرقم أربعة')"><img src="image/الرقم أربعة.jfif"></div> 
-        <div class="Numero" id="num5" onclick="numero('أنا الرقم خمسة')"><img src="image/الرقم خمسة.jfif"></div>
-        <div class="Numero" id="num6" onclick="numero('أنا الرقم ستة')"><img src="image/الرقم ستة.jfif"></div>
+        <section class="characters" aria-label="شخصيات الكوكب">
 
-        <div class="Numero" id="num7" onclick="numero('أنا الرقم سبعة')"><img src="image/الرقم سبعة.jfif"></div> 
-        <div class="Numero" id="num8" onclick="numero('أنا الرقم ثمانية')"><img src="image/الرقم ثمانية.jfif"></div>
-        <div class="Numero" id="num9" onclick="numero('أنا الرقم تسعة')"><img src="image/الرقم تسعة.jfif"></div>
+            <button type="button" class="Numero" id="ra2ed"
+                onclick="numero('أنا رائد الأرقام')"
+                aria-label="رائد الأرقام">
+                <img src="image/رائد الأرقام.jfif" alt="رائد الأرقام">
+            </button>
+
+            <button type="button" class="Numero" id="robo"
+                onclick="numero('أنا مساعد الأرقام')"
+                aria-label="روبو مساعد الأرقام">
+                <img src="image/روبو.jfif" alt="روبو">
+            </button>
+
+        </section>
+
+        <section class="numbers" aria-label="الأرقام من صفر إلى تسعة">
+
+            <button type="button" class="Numero" id="num0"
+                onclick="numero('أنا الرقم صفر')">
+                <img src="image/الرقم صفر.jfif" alt="الرقم صفر">
+            </button>
+
+            <button type="button" class="Numero" id="num1"
+                onclick="numero('أنا الرقم واحد')">
+                <img src="image/الرقم واحد.jfif" alt="الرقم واحد">
+            </button>
+
+            <button type="button" class="Numero" id="num2"
+                onclick="numero('أنا الرقم اثنان')">
+                <img src="image/الرقم اثنان.jfif" alt="الرقم اثنان">
+            </button>
+
+            <button type="button" class="Numero" id="num3"
+                onclick="numero('أنا الرقم ثلاثة')">
+                <img src="image/الرقم ثلاثة.jfif" alt="الرقم ثلاثة">
+            </button>
+
+            <button type="button" class="Numero" id="num4"
+                onclick="numero('أنا الرقم أربعة')">
+                <img src="image/الرقم أربعة.jfif" alt="الرقم أربعة">
+            </button>
+
+            <button type="button" class="Numero" id="num5"
+                onclick="numero('أنا الرقم خمسة')">
+                <img src="image/الرقم خمسة.jfif" alt="الرقم خمسة">
+            </button>
+
+            <button type="button" class="Numero" id="num6"
+                onclick="numero('أنا الرقم ستة')">
+                <img src="image/الرقم ستة.jfif" alt="الرقم ستة">
+            </button>
+
+            <button type="button" class="Numero" id="num7"
+                onclick="numero('أنا الرقم سبعة')">
+                <img src="image/الرقم سبعة.jfif" alt="الرقم سبعة">
+            </button>
+
+            <button type="button" class="Numero" id="num8"
+                onclick="numero('أنا الرقم ثمانية')">
+                <img src="image/الرقم ثمانية.jfif" alt="الرقم ثمانية">
+            </button>
+
+            <button type="button" class="Numero" id="num9"
+                onclick="numero('أنا الرقم تسعة')">
+                <img src="image/الرقم تسعة.jfif" alt="الرقم تسعة">
+            </button>
+
+        </section>
+
     </main>
+
     <footer>
-        <p>جميع الحقوق محفوظة &copy;  2026
-        </p>
-            <p>برنامج آليات تنمية المكتسبات الذهنية</p>
-            <p>المدرب محمد التواتي</p>
+        <p>جميع الحقوق محفوظة &copy; 2026</p>
+        <p>برنامج آليات تنمية المكتسبات الذهنية</p>
+        <p>المدرب محمد التواتي</p>
     </footer>
 
-
     <script src="application.js"></script>
+
 </body>
 </html>
