@@ -3,24 +3,30 @@ const title = document.getElementById('title');
 
 function numero(value) {
 
-    // عرض اسم الشخصية أو الرقم
     title.textContent = value;
 
-    // إيقاف الصوت السابق
+    if (!('speechSynthesis' in window)) {
+        alert("المتصفح لا يدعم النطق الصوتي");
+        return;
+    }
+
     window.speechSynthesis.cancel();
 
-    // إنشاء رسالة صوتية
     const message = new SpeechSynthesisUtterance(value);
 
-    // تحديد اللغة العربية
-    message.lang = "ar-SA";
+    message.lang = "ar";
 
-    // سرعة الصوت
-    message.rate = 0.85;
-
-    // درجة الصوت
+    message.rate = 0.8;
+    message.volume = 1;
     message.pitch = 1;
 
-    // تشغيل الصوت
+    message.onstart = function() {
+        console.log("بدأ الصوت");
+    };
+
+    message.onerror = function(event) {
+        console.log("خطأ صوتي:", event.error);
+    };
+
     window.speechSynthesis.speak(message);
 }
