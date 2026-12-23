@@ -1,20 +1,23 @@
 
+/* GENERAL */
+
 * {
     box-sizing: border-box;
 }
 
 html, body {
     width: 100%;
+    min-height: 100%;
     margin: 0;
     padding: 0;
-    overflow-x: hidden;
 }
 
 body {
-    background: rgb(0, 87, 217);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    overflow-x: hidden;
+    background: rgb(0, 87, 217);
     font-family: system-ui, sans-serif;
 }
 
@@ -24,54 +27,109 @@ header {
     background: rgb(0, 87, 217);
     color: rgb(212, 175, 55);
     text-align: center;
-    text-shadow: 3px 3px 6px black;
-    padding: 10px;
+    text-shadow: 2px 2px 5px black;
+    padding: 15px 10px;
 }
 
 header h1 {
-    font-size: clamp(26px, 5vw, 60px);
-    overflow-wrap: anywhere;
+    font-size: clamp(28px, 5vw, 55px);
+    margin: 10px 0;
 }
 
 header p {
-    font-size: clamp(16px, 3vw, 30px);
+    font-size: clamp(16px, 3vw, 25px);
+    margin: 10px 0;
 }
 
 /* MAIN */
 
 .game {
-    width: 100%;
-    max-width: 612px;
-    margin: 10px auto 30px;
-    padding: 5px;
+    width: 95%;
+    max-width: 850px;
+    margin: 15px auto 30px;
+    padding: 15px;
     text-align: center;
-    color: rgb(212, 175, 55);
-    box-shadow: 3px 4px 10px 2px black;
+    border: 2px solid gold;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px black;
 
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* WELCOME */
+
+.welcome {
+    background: #001044;
+    color: gold;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.welcome h2 {
+    font-size: clamp(20px, 4vw, 30px);
+    margin: 5px;
+}
+
+.welcome p {
+    font-size: clamp(15px, 3vw, 21px);
+    line-height: 1.7;
 }
 
 /* TITLE */
 
 .title {
-    grid-column: 1 / -1;
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
     background: rgb(212, 175, 55);
-    color: rgb(0, 87, 217);
-    padding: 25px 10px;
-    margin: 5px 0;
-    font-size: clamp(24px, 5vw, 50px);
+    color: rgb(0, 60, 160);
+
+    padding: 15px;
+    border-radius: 15px;
+    font-size: clamp(22px, 5vw, 40px);
+    font-weight: bold;
+}
+
+/* CHARACTERS */
+
+.characters {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
 }
 
 /* NUMBERS */
 
+.numbers {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* BUTTONS */
+
 .Numero {
     width: 100%;
     aspect-ratio: 1 / 1;
-    background: rgb(212, 175, 55);
+    padding: 0;
     margin: 0;
+
+    border: 3px solid gold;
+    border-radius: 15px;
+    background: rgb(212, 175, 55);
+
     cursor: pointer;
+    overflow: hidden;
+
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .Numero img {
@@ -79,18 +137,31 @@ header p {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 15px;
-    box-shadow: 0 0 12px rgb(212, 175, 55);
-    transition: 0.3s;
+    border-radius: 11px;
 }
 
-.Numero img:hover {
-    transform: scale(1.04);
-    box-shadow: 0 0 20px gold;
+/* HOVER */
+
+@media (hover: hover) {
+
+    .Numero:hover {
+        transform: scale(1.04);
+        box-shadow: 0 0 15px gold;
+    }
+
 }
 
-.Numero img:active {
+/* CLICK */
+
+.Numero:active {
     transform: scale(0.95);
+}
+
+/* KEYBOARD ACCESS */
+
+.Numero:focus-visible {
+    outline: 4px solid white;
+    outline-offset: 4px;
 }
 
 /* FOOTER */
@@ -98,38 +169,57 @@ header p {
 footer {
     width: 100%;
     margin-top: auto;
+
     background: #001044;
-    font-size: clamp(16px, 3vw, 30px);
-    text-align: center;
-    padding: 15px 10px;
     color: gold;
+
     border-top: 3px solid gold;
+    text-align: center;
+
+    padding: 15px;
+    font-size: clamp(15px, 3vw, 23px);
 }
 
 footer p {
     line-height: 1.7;
-    margin: 12px 0;
+    margin: 8px 0;
 }
 
-/* TABLET AND MOBILE */
+/* TABLET */
 
-@media screen and (max-width: 768px) {
+@media screen and (min-width: 600px) {
+
+    .numbers {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+}
+
+/* COMPUTER */
+
+@media screen and (min-width: 900px) {
+
+    .numbers {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 350px) {
 
     .game {
-        width: 100%;
-        padding: 5px;
-        gap: 5px;
+        width: 98%;
+        padding: 8px;
     }
 
-    header h1 {
-        line-height: 1.5;
+    .numbers {
+        gap: 7px;
     }
 
-    .title {
-        padding: 20px 5px;
+    .characters {
+        gap: 8px;
     }
 
-    footer {
-        padding: 15px 5px;
-    }
 }
